@@ -48,8 +48,8 @@ const SalaZabaw = () => {
                 showButton={false}
                 buttons={[
                   {
-                    text: "Kalendarz listopad",
-                    url: "https://docs.google.com/spreadsheets/d/1U-kQxfYH4AZr0QOtuobZLLng_nWqxKQMyrmZoCcZn-E/edit?usp=sharing"
+                    text: "Kalendarz grudzień",
+                    url: "https://docs.google.com/spreadsheets/d/1rolxbIsfgr_vM6Ecal70NERORpj7UEgjf9iDRBQocMg/edit?usp=sharing"
                   }
                 ]}
                 price="150 zł/90 min*"
