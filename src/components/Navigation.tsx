@@ -114,9 +114,6 @@ const Navigation = () => {
             <Link to="/about" className="hover:text-primary transition-colors uppercase">
               O NAS
             </Link>
-            <Link to="/gallery" className="hover:text-primary transition-colors uppercase">
-              GALERIA
-            </Link>
             <Link to="/spotkania-psiarzy" className="hover:text-primary transition-colors uppercase">
               WYDARZENIA
             </Link>

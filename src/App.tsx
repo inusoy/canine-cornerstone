@@ -18,7 +18,6 @@ import KonsultacjeBehawioralne from "./pages/training/KonsultacjeBehawioralne";
 import SpotkaniaPrzezPlot from "./pages/training/SpotkaniaPrzezPlot";
 import LekOut from "./pages/training/LekOut";
 import Kontakt from "./pages/Kontakt";
-import Gallery from "./pages/Gallery";
 import Search from "./pages/Search";
 import SpotkaniaPsiarzy from "./pages/SpotkaniaPsiarzy";
 import ScrollToTop from "./components/ScrollToTop";
@@ -62,7 +61,6 @@ const App = () => {
               <Route path="/training/lekout" element={<LekOut />} />
               <Route path="/contact" element={<Navigate to="/kontakt" replace />} />
               <Route path="/kontakt" element={<Kontakt />} />
-              <Route path="/gallery" element={<Gallery />} />
               <Route path="/spotkania-psiarzy" element={<SpotkaniaPsiarzy />} />
               <Route path="/search" element={<Search />} />
               <Route path="*" element={<NotFound />} />
